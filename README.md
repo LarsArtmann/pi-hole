@@ -23,6 +23,12 @@ The Pi-hole® is a [DNS sinkhole](https://en.wikipedia.org/wiki/DNS_Sinkhole) th
 - **Modern**: blocks ads over both IPv4 and IPv6
 - **Free**: open source software that helps ensure _you_ are the sole person in control of your privacy
 
+## Architecture Overview
+
+Pi-hole works as a DNS sinkhole that blocks unwanted content at the network level. When client devices make DNS queries, Pi-hole's FTL engine checks if the requested domain is in the blocklist. Blocked queries are responded to with a null response, while allowed queries are forwarded to upstream DNS servers.
+
+For a comprehensive view of Pi-hole's architecture inspired by the C4 model approach, please see our [detailed architecture documentation](docs/architecture.md).
+
 -----
 
 ## One-Step Automated Install
